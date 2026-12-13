@@ -1,0 +1,1 @@
+{"from_name": "bbox", "to_name": "image", "image_rotation": 0, "origin": "prediction", "type": "rectanglelabels", "original_width": 300, "original_height": 247, "value": {"x": 79.38187154134114, "y": 3.297879145695613, "width": 3.26708984375, "height": 2.110688599497683, "rotation": 0, "rectanglelabels": ["L-Intersections"]}}

@@ -1,0 +1,14 @@
+# datasets and generated patches (download them with the scripts in src/)
+data/
+*.parquet
+*.npz
+*.pkl
+# notebooks / python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+# secrets
+.env
+*.token
